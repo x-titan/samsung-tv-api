@@ -1,10 +1,13 @@
 {
-  "name": "samsung-tv-api",
-  "version": "1.0.0",
+  "name": "@x-titan/samsung-tv-api",
+  "version": "0.0.0",
   "private": true,
   "type": "module",
   "engines": {
     "node": ">=22.14"
+  },
+  "publishConfig": {
+    "access": "public"
   },
   "exports": {
     ".": {
