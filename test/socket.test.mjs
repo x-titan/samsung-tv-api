@@ -3,7 +3,7 @@ import { EventEmitter, once } from "node:events";
 import { mock, test } from "node:test";
 import { encrypt, decrypt } from "../dist/crypto.js";
 import { OrsaySocket } from "../dist/socket.js";
-import { SamsungTV } from "samsung-tv-api";
+import { SamsungTV } from "@x-titan/samsung-tv-api";
 
 const session = { sessionId: "42", aesKey: "01".repeat(16) };
 const prefix = "5::/com.samsung.companion:";

@@ -1,7 +1,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
-import SamsungTV from "samsung-tv-api";
+import SamsungTV from "@x-titan/samsung-tv-api";
 import { beginPairing, decrypt, encrypt } from "../dist/crypto.js";
 
 // Synthetic handshake and frame verified against the original implementation.
